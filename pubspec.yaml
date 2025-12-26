@@ -1,0 +1,58 @@
+name: resepkita_fe
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & utility
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  path: ^1.8.3
+
+  # State management & clean architecture helpers
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  get_it: ^7.6.4
+  dartz: ^0.10.1
+
+  # Networking / local storage
+  http: ^1.6.0
+  sqflite: ^2.3.0
+
+  # Firebase (AUTH + Firestore untuk profil/username)
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  firebase_database: ^11.0.0
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - gambar/ayam_kecap.jpg
+    - gambar/baso_aci.jpg
+    - gambar/cireng.jpg
+    - gambar/cookies.jpg
+    - gambar/jamur.jpg
+    - gambar/jengkol.jpg
+    - gambar/kangkung.jpg
+    - gambar/mie.jpg
+    - gambar/nasi_goreng.jpg
+    - gambar/serabi.jpg
+    - gambar/telur.jpg
+    - gambar/tempe_orek.jpg
+    - gambar/profil.jpg

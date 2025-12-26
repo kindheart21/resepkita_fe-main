@@ -1,0 +1,188 @@
+[33mcommit a0c251a1f9b3ab421de5dd4cd4e6f9ee56b252b3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Tue Dec 23 12:33:05 2025 +0700
+
+    TAMBAH RESEP + PROFIL  (TAHAP 1)
+
+[33mcommit 7b87a18d8347db22368146efbb8430fa9c29a1c1[m
+Merge: 2d3e613 ab8532a
+Author: Agung Septian <112328776+kindheart21@users.noreply.github.com>
+Date:   Tue Dec 16 12:51:14 2025 +0700
+
+    Fitur AI Recipe Generator tahap 2 (on progress)
+
+[33mcommit 2d3e613df808f2e5c823fa335888e69ad04023fe[m
+Author: Agung Septian <112328776+kindheart21@users.noreply.github.com>
+Date:   Tue Dec 16 12:07:21 2025 +0700
+
+    fitur AI Recipe Generator tahap 2 (on progress)
+
+[33mcommit ab8532a6d01d03b8f1eb87ae0894dd53e9a3a1d7[m
+Merge: 10e7508 bc7ceb3
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Tue Dec 16 09:46:08 2025 +0700
+
+    halaman tambah resep (4.1)
+
+[33mcommit 10e75085f4bd37f792768f0c31f72ced029b24c6[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Tue Dec 16 09:14:38 2025 +0700
+
+    halaman tambah resep (tahap 4)
+
+[33mcommit 166c8b50421fe098a7cd5caea7630aa7237e2a44[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Tue Dec 16 09:03:53 2025 +0700
+
+    halaman tambah resep (tahap 4)
+
+[33mcommit bc7ceb34bc2425e72c1c8c83f8a1adbb0fee260e[m
+Author: rhoy1234 <rhoymozzagie@gmail.com>
+Date:   Tue Dec 16 02:36:44 2025 +0700
+
+    Kategori Resep
+
+[33mcommit 8f4cc04ab2b9a278cba3f79de71f23cf4a3bcb07[m
+Author: rhoy1234 <rhoymozzagie@gmail.com>
+Date:   Tue Dec 16 02:36:28 2025 +0700
+
+    Kategori Resep
+
+[33mcommit 00900bf1ac444fc2e8a5b684782c93e3029778ee[m
+Author: febyy25 <febinuralifiah@gmail.com>
+Date:   Mon Dec 15 18:11:29 2025 +0700
+
+    Fix user recipe feature and settings state file
+
+[33mcommit c48926f3901f096ee85f1137a13ee758c2d856ef[m
+Author: febyy25 <febinuralifiah@gmail.com>
+Date:   Mon Dec 15 17:42:25 2025 +0700
+
+    dashboard + pencarian
+
+[33mcommit 6bb171318219c6becda945537fa1f901fe9a8016[m
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Mon Dec 15 16:57:45 2025 +0700
+
+    halaman AI Ingredient Recognition(tahap 2)
+
+[33mcommit e502f3d38edc1b95a293883afe1bb8c3bc2cbe59[m
+Merge: 86a1c43 ff50bf7
+Author: sofiya444444 <shofeya12@gmail.com>
+Date:   Mon Dec 15 16:49:07 2025 +0700
+
+    save local changes
+
+[33mcommit 86a1c4389cdf1541e0df0be195a8c913a07395a8[m
+Author: sofiya444444 <shofeya12@gmail.com>
+Date:   Mon Dec 15 16:39:33 2025 +0700
+
+    progres auth
+
+[33mcommit ff50bf7ace7e4e5b16b1a9343f744f231f213f90[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Sun Dec 14 20:39:06 2025 +0700
+
+    halaman tambah resep (tahap 3.1)
+
+[33mcommit 38aeee4f35bf68616248ca50d9eebcfb55bae09d[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Sun Dec 14 20:20:34 2025 +0700
+
+    HALAMAN TAMBAH RESEP ( Tahap 3)
+
+[33mcommit 642420d1cdfc823e47f52b2aef72cc94f09b093f[m
+Merge: 4578bd9 9ea388f
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Thu Dec 11 17:42:19 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 4578bd928100d9a9a2d45ad0e33075892f6d9c57[m
+Author: Dicky Bagus <batalion2725@email.com>
+Date:   Thu Dec 11 17:09:18 2025 +0700
+
+    halaman tambah resep (tahap 2)
+
+[33mcommit 9ea388f9fdc4e54f922a1ca5b890007f5b5c7a09[m
+Author: DickyBagusPrasetyo <batalion2725@gmail.com>
+Date:   Tue Dec 9 14:30:32 2025 +0700
+
+    halaman tambah resep (tahap 1)
+
+[33mcommit f804c9ce68bf9250779491cafbef4c9737997fb6[m
+Merge: 9aa2a8e 27b88f0
+Author: febyy25 <febinuralifiah@gmail.com>
+Date:   Tue Dec 9 14:19:01 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 9aa2a8ea619bc9aac6bb55466a79f47e6aefb91a[m
+Merge: 4c052ff dd7f40b
+Author: febyy25 <febinuralifiah@gmail.com>
+Date:   Tue Dec 9 14:13:16 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 27b88f080cb58342f5fd27188dd34c9072cda275[m
+Merge: 8acf137 3a3da7a
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Tue Dec 9 13:14:23 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 8acf13719deafd34e598b3b77b8ad40ebbf72344[m
+Merge: 0d5bb3e dd7f40b
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Tue Dec 9 13:12:42 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 3a3da7ab20320376b44f12dc86b15c8b1b995c74[m
+Merge: 15ed13c dd7f40b
+Author: Agung Septian <112328776+kindheart21@users.noreply.github.com>
+Date:   Tue Dec 9 13:05:31 2025 +0700
+
+    Merge branch 'main' of https://github.com/brilliant735/resepkita_fe
+
+[33mcommit 0d5bb3e69c4fe14a90452e3e454cd68f4996a299[m
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Tue Dec 9 13:05:12 2025 +0700
+
+    Commit: Perubahan lokal pada main.dart
+
+[33mcommit 15ed13ca871779f0d1e3972a527eaa7ee6094979[m
+Author: Agung Septian <112328776+kindheart21@users.noreply.github.com>
+Date:   Tue Dec 9 13:04:57 2025 +0700
+
+    fitur AI Recipe Generator + Smart Recommendation (progress)
+
+[33mcommit dfb8fc76548ce77ce30e857f20f760bbd9377fe1[m
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Tue Dec 9 12:49:29 2025 +0700
+
+    halaman integrasi kamera(tahap1)
+
+[33mcommit 4c052ff3180b5174702786e3632da4bada3db37c[m
+Author: febyy25 <febinuralifiah@gmail.com>
+Date:   Tue Dec 9 12:42:15 2025 +0700
+
+    dashboard1
+
+[33mcommit dd7f40b56bf3f51e84133c077dbd3ea040c8a91d[m
+Author: sofiya444444 <shofeya12@gmail.com>
+Date:   Tue Dec 9 12:40:42 2025 +0700
+
+    Halaman Login
+
+[33mcommit 511b7d67645c3307cd68ee8a12b7f21707d54e91[m
+Author: Agung Septian <112328776+kindheart21@users.noreply.github.com>
+Date:   Tue Dec 9 11:35:02 2025 +0700
+
+    struktur folder clean architecture
+
+[33mcommit 1fbd412e8884bfb47410ae24f416b66f4c636eb3[m
+Author: brilliant735 <brilla246@gmail.com>
+Date:   Tue Dec 9 08:00:51 2025 +0700
+
+    inisialisasi kolaborasi pml2025
